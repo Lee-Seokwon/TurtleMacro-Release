@@ -4,8 +4,7 @@
 
 Unlike traditional time-delay or blind-click macros that keep running regardless of screen state, **TurtleMacro** watches a specific Region of Interest (ROI) and executes your macro **only after the target text condition is met**.
 
-![TurtleMacro Region & Text Trigger Preview](./screenshots/turtlemacro-roi.png)
-> *Replace `./screenshots/turtlemacro-roi.png` with your actual `TurtleMacro.exe` capture showing the selected screen region, target text rule, and macro actions.*
+<img width="484" height="421" alt="image" src="https://github.com/user-attachments/assets/85904e6f-18e8-4e0a-9e55-a05a28bc856e" />
 
 ---
 
@@ -52,7 +51,7 @@ Unlike traditional time-delay or blind-click macros that keep running regardless
 
 정해진 시간 간격이나 단순 반복만으로 움직이는 일반 매크로와 달리, **화면 속 특정 문구 등장 여부**를 조건으로 삼기 때문에 불필요한 실행이나 엉뚱한 위치 클릭을 줄일 수 있습니다.
 
-![TurtleMacro 영역 지정 및 문구 감지 캡처](./screenshots/turtlemacro-roi.png)
+<img width="484" height="421" alt="image" src="https://github.com/user-attachments/assets/85904e6f-18e8-4e0a-9e55-a05a28bc856e" />
 
 ### 일반 매크로와의 차이점
 
